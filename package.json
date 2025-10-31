@@ -1,0 +1,16 @@
+{
+  "name": "langchain_real",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "run": "dotenvx run -- bun src/index.ts"
+  },
+  "dependencies": {
+    "@langchain/langgraph": "^1.0.1",
+    "@langchain/openai": "^1.0.0",
+    "langchain": "^1.0.2"
+  },
+  "private": true
+}
